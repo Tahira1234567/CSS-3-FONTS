@@ -1,0 +1,14 @@
+.first-para{
+text-align: center;
+text-decoration: underline;
+color: rgb(4, 4, 173);
+}
+.second-para{
+font-family: "Freckle Face", system-ui;
+}
+.third-para{
+font-family: "Cedarville Cursive", cursive;
+}
+.fourth-para{
+text-shadow: 1.3px 1.3px  rgb(150, 149, 149) ;
+}
